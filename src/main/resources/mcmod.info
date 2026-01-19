@@ -1,0 +1,26 @@
+[
+{
+  "modid": "ArmorHud",
+  "name": "ArmorHud",
+  "description": "BigBFace's ArmorHud:
+            - 感谢你使用我的Mod 是本Mod的作者应天
+     - 欢迎订阅我的优酷频道 http://i.youku.com/yingtian233
+     - 如果你想修改本Mod的设置 .minecraft/config/ArmorHud.cfg
+     - 也可以打开游戏里的控制 查看这个Mod的那一项 修改按键后按下按键修改 默认按键小键盘数字9
+     - 再次感谢你的支持！",
+  "version": "1.0.0",
+  "url": "http://i.youku.com/yingtian233",
+  "updateUrl": "",
+  "authorList": [
+    "BigBFace"
+    
+  ],
+  "credits": "Created by BigBFace",
+  "logoFile": "logo.png",
+  "screenshots": [
+  ],
+  "parent":"",
+  "dependencies": [
+  ]
+}
+]
