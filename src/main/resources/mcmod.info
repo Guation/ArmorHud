@@ -1,19 +1,19 @@
 [
 {
-  "modid": "ArmorHud",
+  "modid": "${modid}",
   "name": "ArmorHud",
   "description": "BigBFace's ArmorHud:
-            - ¸ĞĞ»ÄãÊ¹ÓÃÎÒµÄMod ÊÇ±¾ModµÄ×÷ÕßÓ¦Ìì
-     - »¶Ó­¶©ÔÄÎÒµÄÓÅ¿áÆµµÀ http://i.youku.com/yingtian233
-     - Èç¹ûÄãÏëĞŞ¸Ä±¾ModµÄÉèÖÃ .minecraft/config/ArmorHud.cfg
-     - Ò²¿ÉÒÔ´ò¿ªÓÎÏ·ÀïµÄ¿ØÖÆ ²é¿´Õâ¸öModµÄÄÇÒ»Ïî ĞŞ¸Ä°´¼üºó°´ÏÂ°´¼üĞŞ¸Ä Ä¬ÈÏ°´¼üĞ¡¼üÅÌÊı×Ö9
-     - ÔÙ´Î¸ĞĞ»ÄãµÄÖ§³Ö£¡",
-  "version": "1.0.0",
+            - æ„Ÿè°¢ä½ ä½¿ç”¨æˆ‘çš„Mod æ˜¯æœ¬Modçš„ä½œè€…åº”å¤©
+     - æ¬¢è¿è®¢é˜…æˆ‘çš„ä¼˜é…·é¢‘é“ http://i.youku.com/yingtian233
+     - å¦‚æœä½ æƒ³ä¿®æ”¹æœ¬Modçš„è®¾ç½® .minecraft/config/ArmorHud.cfg
+     - ä¹Ÿå¯ä»¥æ‰“å¼€æ¸¸æˆé‡Œçš„æ§åˆ¶ æŸ¥çœ‹è¿™ä¸ªModçš„é‚£ä¸€é¡¹ ä¿®æ”¹æŒ‰é”®åæŒ‰ä¸‹æŒ‰é”®ä¿®æ”¹ é»˜è®¤æŒ‰é”®å°é”®ç›˜æ•°å­—9
+     - å†æ¬¡æ„Ÿè°¢ä½ çš„æ”¯æŒï¼",
+  "version": "${version}",
   "url": "http://i.youku.com/yingtian233",
   "updateUrl": "",
   "authorList": [
-    "BigBFace"
-    
+    "BigBFace",
+    "Guation"
   ],
   "credits": "Created by BigBFace",
   "logoFile": "logo.png",
