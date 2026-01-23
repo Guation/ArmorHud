@@ -1,6 +1,3 @@
-/*
- * Decompiled with CFR 0.152.
- */
 package ArmorHud.util;
 
 import net.minecraft.client.gui.Gui;
